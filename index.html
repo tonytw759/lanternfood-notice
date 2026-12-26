@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>燈籠滷味｜樂華分店付款說明</title>
+  <style>
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    body {
+      margin: 0;
+      background: #ffffff;
+      color: #222222;
+      font-family: "Noto Sans TC", -apple-system, BlinkMacSystemFont, "PingFang TC", "Microsoft JhengHei", sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    .site-header {
+      background: #ffffff;
+      border-bottom: 1px solid #eeeeee;
+      padding: 12px 20px;
+      text-align: center;
+    }
+    .site-header a { display: inline-block; }
+    .site-header img { height: 54px; width: auto; display: block; margin: 0 auto; }
+    .hero {
+      position: relative;
+      width: 100%;
+      height: 210px;
+      background-image: url("https://static.wixstatic.com/media/bc3195_171c6bc9f61b45448280b9b2c86ae783~mv2.jpg/v1/fill/w_1265,h_580,fp_0.50_0.50,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/bc3195_171c6bc9f61b45448280b9b2c86ae783~mv2.jpg");
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(18, 12, 10, 0.48);
+    }
+    .hero-logo {
+      position: relative;
+      z-index: 1;
+      width: min(260px, 68vw);
+      height: auto;
+      display: block;
+      filter: drop-shadow(0 2px 10px rgba(0, 0, 0, 0.35));
+    }
+    .content {
+      flex: 1;
+      width: 100%;
+      max-width: 440px;
+      margin: 0 auto;
+      padding: 44px 24px 52px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .branch-label {
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 4px;
+      color: #b22222;
+      margin-bottom: 12px;
+    }
+    .divider {
+      width: 32px;
+      height: 2px;
+      background: #b22222;
+      margin: 0 auto 22px;
+    }
+    h1 {
+      font-family: "Noto Serif TC", "Songti TC", "PMingLiU", serif;
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      line-height: 1.45;
+      color: #1a1a1a;
+      margin: 0 0 14px;
+    }
+    p {
+      font-size: 15px;
+      line-height: 1.8;
+      color: #666666;
+      margin: 0 0 34px;
+    }
+    .btn-back {
+      display: block;
+      width: 100%;
+      padding: 15px 24px;
+      background: #1f1f1f;
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 500;
+      letter-spacing: 2px;
+      border-radius: 2px;
+      transition: background 0.2s ease;
+    }
+    .btn-back:hover { background: #b22222; }
+    .btn-back:active { opacity: 0.9; }
+    .sub-link {
+      display: inline-block;
+      margin-top: 18px;
+      font-size: 13px;
+      letter-spacing: 1px;
+      color: #888888;
+      text-decoration: none;
+      border-bottom: 1px solid #dddddd;
+      padding-bottom: 2px;
+    }
+    .sub-link:hover { color: #222222; border-color: #222222; }
+    .site-footer {
+      border-top: 1px solid #eeeeee;
+      padding: 20px 16px;
+      text-align: center;
+      font-size: 12px;
+      color: #999999;
+      letter-spacing: 0.5px;
+    }
+    @media (min-width: 640px) {
+      .hero { height: 260px; }
+      .hero-logo { width: 310px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a href="https://www.lanternfood.com">
+      <img src="https://static.wixstatic.com/media/bc3195_789e733f969b4823bb53a36c82278d60~mv2.jpg/v1/fill/w_209,h_112,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/LANTERN.jpg" alt="燈籠滷味" />
+    </a>
+  </header>
+  <section class="hero" aria-label="燈籠滷味">
+    <img class="hero-logo" src="https://static.wixstatic.com/media/bc3195_aa404b4a60f64f11b59b414f25c01a0f~mv2.png/v1/fill/w_600,h_201,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/%E7%87%88%E7%B1%A0%E9%80%8F%E5%AD%97.png" alt="燈籠滷味 Lantern soy sauce braised food" />
+  </section>
+  <main class="content">
+    <div class="branch-label">樂華分店</div>
+    <div class="divider"></div>
+    <h1>本門市僅提供現場現金付款</h1>
+    <p>本次未扣款，已選餐點皆已保留。<br />請返回結帳頁，改選「現金付款」即可。</p>
+    <a class="btn-back" id="backBtn" href="https://www.lanternfood.com">返回結帳・改選現金付款</a>
+    <div>
+      <a class="sub-link" href="https://www.lanternfood.com">回燈籠滷味首頁</a>
+    </div>
+  </main>
+  <footer class="site-footer">Copyright © 2015 燈籠滷味 版權所有</footer>
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      var back = params.get('back');
+      if (back && /^https:\/\/([a-z0-9-]+\.)*(lanternfood\.com|wix\.com)(\/|$)/i.test(back)) {
+        document.getElementById('backBtn').href = back;
+      }
+    })();
+  </script>
+</body>
+</html>
