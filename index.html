@@ -149,10 +149,23 @@
   <footer class="site-footer">Copyright © 2015 燈籠滷味 版權所有</footer>
   <script>
     (function () {
+      var STORAGE_KEY = 'lantern_lehua_back';
+      var ALLOWED_BACK = /^https:\/\/([a-z0-9-]+\.)*(lanternfood\.com|wix\.com)(\/|$)/i;
       var params = new URLSearchParams(window.location.search);
       var back = params.get('back');
-      if (back && /^https:\/\/([a-z0-9-]+\.)*(lanternfood\.com|wix\.com)(\/|$)/i.test(back)) {
+      if (back && ALLOWED_BACK.test(back)) {
         document.getElementById('backBtn').href = back;
+        try { sessionStorage.setItem(STORAGE_KEY, back); } catch (e) {}
+      } else {
+        try {
+          var savedBack = sessionStorage.getItem(STORAGE_KEY);
+          if (savedBack && ALLOWED_BACK.test(savedBack)) {
+            document.getElementById('backBtn').href = savedBack;
+          }
+        } catch (e) {}
+      }
+      if (window.location.search) {
+        try { window.history.replaceState(null, '', window.location.pathname); } catch (e) {}
       }
     })();
   </script>
